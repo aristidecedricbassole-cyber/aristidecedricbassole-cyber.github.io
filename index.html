@@ -2,44 +2,127 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aristide Cédric Bassolé — photographe, vidéaste indépendant et facilitateur de jeunes à Ouagadougou. Images, films et récits qui livrent des résultats concrets.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Aristide Cédric Bassolé — photographe, vidéaste et facilitateur indépendant à Ouagadougou. Reportages, films, portraits et ateliers pour entreprises, ONG et institutions.">
   <meta name="theme-color" content="#f9f8f5">
-  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Aristide Cédric Bassolé">
   <title>Aristide Cédric Bassolé — Photographe · Vidéaste · Facilitateur</title>
 
   <!-- Open Graph / partage social -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aristide Cédric Bassolé">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Aristide Cédric Bassolé — Photographe · Vidéaste · Facilitateur">
-  <meta property="og:description" content="Images, films et récits qui livrent des résultats concrets. Indépendant à Ouagadougou.">
-  <meta property="og:image" content="https://aristidecedricbassole-cyber.github.io/assets/portrait.png">
+  <meta property="og:description" content="Des images, des films et des récits qui livrent des résultats concrets. Indépendant à Ouagadougou, Burkina Faso.">
+  <meta property="og:image" content="https://aristidecedricbassole-cyber.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait d'Aristide Cédric Bassolé et présentation de son portfolio">
   <meta property="og:url" content="https://aristidecedricbassole-cyber.github.io/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aristide Cédric Bassolé — Photographe · Vidéaste · Facilitateur">
+  <meta name="twitter:description" content="Des images, des films et des récits qui livrent des résultats concrets. Ouagadougou, Burkina Faso.">
+  <meta name="twitter:image" content="https://aristidecedricbassole-cyber.github.io/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Portrait d'Aristide Cédric Bassolé et présentation de son portfolio">
   <link rel="canonical" href="https://aristidecedricbassole-cyber.github.io/">
+
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121521'/%3E%3Ctext x='10' y='44' font-family='Georgia' font-size='34' fill='%23f9f8f5'%3EAC%3C/text%3E%3Ccircle cx='55' cy='45' r='4' fill='%231652ca'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('ac-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+      } catch (e) {}
+      // Filet de sécurité : ne jamais laisser le voile de chargement bloquer la page.
+      window.setTimeout(function () {
+        document.body.classList.remove('is-loading');
+        document.body.classList.add('loaded');
+      }, 4000);
+    })();
+  </script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Aristide Cédric Bassolé",
-    "jobTitle": "Photographe, vidéaste et facilitateur de jeunes",
-    "email": "mailto:aristidecedricbassole@gmail.com",
-    "url": "https://aristidecedricbassole-cyber.github.io/",
-    "address": { "@type": "PostalAddress", "addressLocality": "Ouagadougou", "addressCountry": "BF" },
-    "sameAs": [
-      "https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265",
-      "https://www.instagram.com/aristide_cedric_/",
-      "https://www.facebook.com/aristidecedric.bassole.7/"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://aristidecedricbassole-cyber.github.io/#person",
+        "name": "Aristide Cédric Bassolé",
+        "jobTitle": "Photographe, vidéaste et facilitateur",
+        "description": "Photographe et vidéaste indépendant à Ouagadougou, spécialisé en reportages, films institutionnels, portraits et facilitation de jeunes.",
+        "email": "aristidecedricbassole@gmail.com",
+        "telephone": "+22656162255",
+        "url": "https://aristidecedricbassole-cyber.github.io/",
+        "image": "https://aristidecedricbassole-cyber.github.io/assets/og-image.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ouagadougou", "addressCountry": "BF" },
+        "knowsAbout": ["Photographie", "Vidéographie", "Montage vidéo", "Étalonnage", "Storytelling", "Facilitation", "Leadership"],
+        "sameAs": [
+          "https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265",
+          "https://www.instagram.com/aristide_cedric_/",
+          "https://www.facebook.com/aristidecedric.bassole.7/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aristidecedricbassole-cyber.github.io/#website",
+        "url": "https://aristidecedricbassole-cyber.github.io/",
+        "name": "Aristide Cédric Bassolé — Portfolio",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://aristidecedricbassole-cyber.github.io/#person" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://aristidecedricbassole-cyber.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quels types de projets acceptez-vous ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Reportages photo, films institutionnels et publicitaires, contenus pour les réseaux sociaux, portraits d'entreprise, couvertures d'événements, ainsi que des ateliers de facilitation et de soft skills." }
+          },
+          {
+            "@type": "Question",
+            "name": "Travaillez-vous en dehors de Ouagadougou ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui. Je suis basé à Ouagadougou et j'interviens dans tout le Burkina Faso. Pour l'international, je peux cadrer une production à distance ou me déplacer selon le projet et le budget." }
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le délai pour recevoir mes images ou mon film ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Une sélection de photos est généralement livrée sous 48 à 72 heures. Pour une vidéo, comptez une à deux semaines selon la durée, le montage et les allers-retours. Le calendrier est fixé dès le cadrage." }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment se passe une collaboration ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Quatre étapes : cadrage du besoin et de l'objectif, production, livraison des fichiers dans les formats adaptés, puis ajustements. Vous avez un seul interlocuteur du début à la fin." }
+          },
+          {
+            "@type": "Question",
+            "name": "Dans quels formats sont livrés les fichiers ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Photos en haute définition, optimisées pour le web et l'impression. Vidéos en MP4 adaptées à chaque canal : écran large, vertical réseaux sociaux, format carré." }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment démarrer un projet ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Écrivez-moi via le formulaire, WhatsApp ou e-mail avec quelques lignes sur votre projet, votre audience et votre échéance. Je réponds sous 24 heures avec une proposition claire." }
+          }
+        ]
+      }
     ]
   }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/portrait-853.webp" imagesrcset="assets/portrait-480.webp 480w, assets/portrait-853.webp 853w" imagesizes="(max-width: 900px) 90vw, 460px" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="is-loading">
@@ -64,8 +147,8 @@
   <!-- ============ EN-TÊTE ============ -->
   <header class="header" id="top">
     <div class="container header-inner">
-      <a href="#accueil" class="brand" aria-label="Accueil">
-        <span class="brand-icon">AC<span>.</span></span>
+      <a href="#accueil" class="brand" aria-label="Aristide Cédric Bassolé — accueil">
+        <span class="brand-icon" aria-hidden="true">AC<span>.</span></span>
         <span class="brand-name">Aristide Cédric Bassolé</span>
       </a>
 
@@ -78,31 +161,36 @@
       </nav>
 
       <div class="header-actions">
-        <button class="search-btn" id="searchBtn" aria-label="Rechercher">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <button class="search-btn" id="searchBtn" type="button" aria-label="Rechercher dans le site" aria-expanded="false" aria-controls="searchOverlay">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
           <span>Rechercher</span><kbd>⌘ K</kbd>
         </button>
-        <button class="icon-btn" id="themeBtn" aria-label="Changer de thème" title="Changer de thème">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème" title="Changer de thème" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg>
         </button>
-        <div class="lang" aria-label="Langue"><button class="active">FR</button><button>EN</button></div>
-        <a href="#contact" class="btn btn-primary header-cta">Me contacter <span>↗</span></a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+        <a href="#contact" class="btn btn-primary header-cta">Me contacter <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span></button>
       </div>
     </div>
-    <div class="mobile-nav" id="mobileNav">
-      <a href="#impact">Résultats</a><a href="#competences">Compétences</a><a href="#services">Services</a>
-      <a href="#projets">Projets</a><a href="#about">À propos</a><a href="#contact">Contact</a>
-    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile">
+      <a href="#impact">Résultats</a>
+      <a href="#competences">Compétences</a>
+      <a href="#services">Services</a>
+      <a href="#projets">Projets</a>
+      <a href="#about">À propos</a>
+      <a href="#faq">Questions fréquentes</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <!-- ============ RECHERCHE ============ -->
   <div class="search-overlay" id="searchOverlay" aria-hidden="true">
-    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Recherche">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+      <h2 class="sr-only" id="searchTitle">Rechercher dans le site</h2>
       <div class="search-input-wrap">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-        <input type="text" id="searchInput" placeholder="Rechercher une section, une compétence, un projet…" autocomplete="off">
-        <kbd>ESC</kbd>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input type="search" id="searchInput" placeholder="Rechercher une section, un projet…" autocomplete="off" aria-label="Rechercher une section, un projet">
+        <kbd aria-hidden="true">ESC</kbd>
       </div>
       <div class="search-results" id="searchResults">
         <p class="search-hint">Suggestions</p>
@@ -111,8 +199,10 @@
         <a href="#services"><span>Services</span><small>Comment je travaille</small></a>
         <a href="#projets"><span>Projets</span><small>Réalisations sélectionnées</small></a>
         <a href="#about"><span>À propos</span><small>Parcours et profil</small></a>
+        <a href="#faq"><span>Questions fréquentes</span><small>Délais, formats, collaboration</small></a>
         <a href="#contact"><span>Contact</span><small>Démarrer un projet</small></a>
       </div>
+      <p class="search-foot">↑ ↓ pour naviguer · Entrée pour ouvrir · Échap pour fermer</p>
     </div>
   </div>
 
@@ -123,8 +213,8 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="status-bar">
-            <span class="status"><i></i> Disponible pour des projets</span>
-            <span class="dot-sep">·</span>
+            <span class="status"><i aria-hidden="true"></i> Disponible pour des projets</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
             <span>Burkina Faso · remote · <span id="clock">--:--</span> GMT</span>
           </div>
           <p class="hero-eyebrow">ARISTIDE CÉDRIC BASSOLÉ — PHOTOGRAPHE · VIDÉASTE · FACILITATEUR</p>
@@ -136,26 +226,30 @@
           </h1>
           <p class="hero-lead">J'aide entreprises, ONG et institutions à transformer leurs idées en films, reportages et récits visuels qui font parler d'elles — du concept au montage final. Un seul interlocuteur, de l'image à l'impact.</p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Discuter de votre projet <span>↗</span></a>
-            <a href="#impact" class="btn btn-outline">Voir les résultats <span>↓</span></a>
+            <a href="#contact" class="btn btn-primary">Discuter de votre projet <span aria-hidden="true">↗</span></a>
+            <a href="#projets" class="btn btn-outline">Voir les projets <span aria-hidden="true">↓</span></a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="portrait-card" data-parallax>
-            <img src="assets/portrait.png" alt="Portrait d'Aristide Cédric Bassolé">
+            <img src="assets/portrait-853.webp"
+                 srcset="assets/portrait-480.webp 480w, assets/portrait-853.webp 853w"
+                 sizes="(max-width: 900px) 90vw, 460px"
+                 width="853" height="1280"
+                 alt="Portrait d'Aristide Cédric Bassolé" fetchpriority="high" decoding="async">
             <div class="portrait-caption"><strong>Aristide Cédric Bassolé</strong><span>PHOTOGRAPHE · VIDÉASTE · FACILITATEUR</span></div>
           </div>
           <div class="float-badge badge-top">
-            <span class="fb-icon green">★</span>
+            <span class="fb-icon green" aria-hidden="true">★</span>
             <span><strong>Engagé jeunesse</strong><small>Facilitateur AIESEC</small></span>
           </div>
           <div class="float-badge badge-left">
-            <span class="fb-icon purple">▦</span>
+            <span class="fb-icon purple" aria-hidden="true">▦</span>
             <span><strong>04</strong><small>expertises réunies</small></span>
           </div>
           <div class="float-badge badge-right">
-            <span class="fb-icon blue">◎</span>
+            <span class="fb-icon blue" aria-hidden="true">◎</span>
             <span><strong>100%</strong><small>du concept à la livraison</small></span>
           </div>
           <div class="round-badge" aria-hidden="true">
@@ -180,21 +274,21 @@
 
         <div class="result-grid">
           <article class="result-card card-blue">
-            <div class="rc-top"><span class="rc-icon">◎</span><span class="rc-tag">Production</span></div>
+            <div class="rc-top"><span class="rc-icon" aria-hidden="true">◎</span><span class="rc-tag">Production</span></div>
             <strong class="rc-number">100<span>%</span></strong>
             <p class="rc-title">Du concept au montage final</p>
             <p class="rc-desc">Tournage, réalisation, étalonnage et livraison dans les formats adaptés à chaque canal.</p>
             <a href="#projets" class="rc-link">Voir le détail →</a>
           </article>
           <article class="result-card card-green">
-            <div class="rc-top"><span class="rc-icon">★</span><span class="rc-tag">Engagement</span></div>
+            <div class="rc-top"><span class="rc-icon" aria-hidden="true">★</span><span class="rc-tag">Engagement</span></div>
             <strong class="rc-number">2023</strong>
             <p class="rc-title">Au service des jeunes</p>
             <p class="rc-desc">Facilitation, leadership et ateliers de soft skills avec AIESEC in Burkina Faso.</p>
-            <a href="#facilitation" class="rc-link">Voir le détail →</a>
+            <a href="#services" class="rc-link">Voir le détail →</a>
           </article>
           <article class="result-card card-purple">
-            <div class="rc-top"><span class="rc-icon">▦</span><span class="rc-tag">Polyvalence</span></div>
+            <div class="rc-top"><span class="rc-icon" aria-hidden="true">▦</span><span class="rc-tag">Polyvalence</span></div>
             <strong class="rc-number">04</strong>
             <p class="rc-title">Expertises complémentaires</p>
             <p class="rc-desc">Photo, vidéo, storytelling et facilitation — un seul interlocuteur pour tout.</p>
@@ -228,30 +322,46 @@
 
         <div class="skill-grid">
           <article class="skill-card">
-            <div class="skill-head"><span class="skill-icon blue">◎</span><div><h3>Photographie</h3><p>Capturer l'instant juste</p></div></div>
+            <div class="skill-head"><span class="skill-icon blue" aria-hidden="true">◎</span><div><h3>Photographie</h3><p>Capturer l'instant juste</p></div></div>
             <div class="skill-tags"><span>Reportage</span><span>Portrait</span><span>Événement</span><span>Étalonnage</span></div>
-            <div class="skill-proof"><img src="assets/reportage.jpg" alt="Reportage"><img src="assets/gear.jpg" alt="Matériel"><span>+6</span></div>
+            <div class="skill-proof">
+              <img src="assets/galerie/ceremonie-promotion-700.webp" width="54" height="42" alt="Cérémonie officielle photographiée lors d'un reportage" loading="lazy" decoding="async">
+              <img src="assets/galerie/portrait-beaute-700.webp" width="54" height="42" alt="Portrait studio en lumière douce" loading="lazy" decoding="async">
+              <span>+10</span>
+            </div>
             <p class="skill-count">Prouvé par 10 projets</p>
           </article>
 
           <article class="skill-card">
-            <div class="skill-head"><span class="skill-icon green">▶</span><div><h3>Vidéographie</h3><p>Du tournage au montage</p></div></div>
+            <div class="skill-head"><span class="skill-icon green" aria-hidden="true">▶</span><div><h3>Vidéographie</h3><p>Du tournage au montage</p></div></div>
             <div class="skill-tags"><span>Tournage</span><span>Réalisation</span><span>Montage</span><span>Films</span></div>
-            <div class="skill-proof"><img src="assets/video.jpg" alt="Vidéo"><img src="assets/workshop.jpg" alt="Atelier"><span>+4</span></div>
+            <div class="skill-proof">
+              <img src="assets/galerie/scene-et-lumieres-700.webp" width="54" height="42" alt="Scène de concert et jeux de lumières" loading="lazy" decoding="async">
+              <img src="assets/galerie/live-sur-scene-700.webp" width="54" height="42" alt="Artiste filmé en concert" loading="lazy" decoding="async">
+              <span>+8</span>
+            </div>
             <p class="skill-count">Prouvé par 8 projets</p>
           </article>
 
           <article class="skill-card">
-            <div class="skill-head"><span class="skill-icon purple">✦</span><div><h3>Storytelling</h3><p>Donner du sens à l'image</p></div></div>
+            <div class="skill-head"><span class="skill-icon purple" aria-hidden="true">✦</span><div><h3>Storytelling</h3><p>Donner du sens à l'image</p></div></div>
             <div class="skill-tags"><span>Brand content</span><span>Identité</span><span>Récit visuel</span></div>
-            <div class="skill-proof"><img src="assets/gear.jpg" alt="Identité"><img src="assets/landscape.jpg" alt="Récit"><span>+3</span></div>
+            <div class="skill-proof">
+              <img src="assets/galerie/mode-direction-700.webp" width="54" height="42" alt="Portrait mode en studio" loading="lazy" decoding="async">
+              <img src="assets/galerie/tenue-traditionnelle-700.webp" width="54" height="42" alt="Portrait en tenue traditionnelle burkinabè" loading="lazy" decoding="async">
+              <span>+5</span>
+            </div>
             <p class="skill-count">Prouvé par 5 projets</p>
           </article>
 
           <article class="skill-card">
-            <div class="skill-head"><span class="skill-icon orange">★</span><div><h3>Facilitation</h3><p>Transmettre et fédérer</p></div></div>
+            <div class="skill-head"><span class="skill-icon orange" aria-hidden="true">★</span><div><h3>Facilitation</h3><p>Transmettre et fédérer</p></div></div>
             <div class="skill-tags"><span>Leadership</span><span>Soft skills</span><span>AIESEC</span></div>
-            <div class="skill-proof"><img src="assets/workshop.jpg" alt="Atelier"><img src="assets/reportage.jpg" alt="Groupe"><span>+2</span></div>
+            <div class="skill-proof">
+              <img src="assets/filo/03-prise-de-notes-700.webp" width="54" height="42" alt="Participant prenant des notes pendant un atelier" loading="lazy" decoding="async">
+              <img src="assets/galerie/grand-rassemblement-700.webp" width="54" height="42" alt="Grand rassemblement vu du ciel" loading="lazy" decoding="async">
+              <span>+6</span>
+            </div>
             <p class="skill-count">Prouvé par 6 ateliers</p>
           </article>
         </div>
@@ -317,35 +427,45 @@
         <div class="section-head">
           <span class="section-num">04</span><span class="section-label">PROJETS</span>
           <h2 data-split>Des projets concrets, <span class="hl-blue">des images qui comptent</span></h2>
-          <p>Des projets réels et une sélection de ce que je produis au quotidien. <span class="demo">Les autres visuels restent des démonstrations.</span></p>
+          <p>Une sélection de reportages, de films et de dispositifs produits sur le terrain.</p>
         </div>
 
         <div class="project-filters" role="group" aria-label="Filtrer les projets">
-          <button class="pf is-active" data-filter="all">Tous <sup>06</sup></button>
-          <button class="pf" data-filter="video">Vidéo <sup>01</sup></button>
-          <button class="pf" data-filter="photo">Photo <sup>04</sup></button>
-          <button class="pf" data-filter="facilitation">Facilitation <sup>01</sup></button>
+          <button class="pf is-active" type="button" data-filter="all" aria-pressed="true">Tous <sup>06</sup></button>
+          <button class="pf" type="button" data-filter="video" aria-pressed="false">Vidéo <sup>01</sup></button>
+          <button class="pf" type="button" data-filter="photo" aria-pressed="false">Photo <sup>04</sup></button>
+          <button class="pf" type="button" data-filter="facilitation" aria-pressed="false">Facilitation <sup>01</sup></button>
         </div>
+        <p class="sr-only" id="filterStatus" aria-live="polite"></p>
 
         <div class="project-grid" id="projectGrid">
           <!-- ============ GALERIE PHOTO — SÉLECTION RÉELLE ============ -->
-          <article class="photo-gallery reveal" data-gallery="selection" data-cat="photo" aria-roledescription="carrousel" aria-label="Sélection photographique">
+          <article class="photo-gallery reveal" data-gallery="selection" data-cat="photo" role="region" aria-roledescription="carrousel" aria-labelledby="selectionTitle">
             <div class="pg-head">
               <div>
                 <span class="pg-kicker">Sélection photographique</span>
-                <h3>Reportages, portraits &amp; grand format</h3>
+                <h3 id="selectionTitle">Reportages, portraits &amp; grand format</h3>
               </div>
-              <span class="pg-counter" aria-live="polite"><b data-count>01</b> / <span data-total>12</span></span>
+              <span class="pg-counter" aria-hidden="true"><b data-count>01</b><span> / </span><span data-total>12</span></span>
             </div>
 
-            <div class="pg-stage" data-stage tabindex="0" aria-label="Galerie photo — utilisez les flèches du clavier ou balayez">
+            <div class="pg-stage" data-stage tabindex="0" role="group" aria-labelledby="selectionTitle" aria-describedby="selectionHelp">
               <div class="pg-backdrop" data-backdrop aria-hidden="true"></div>
-              <img class="pg-image" data-image src="assets/galerie/ceremonie-officielle.jpg"
-                   alt="Cérémonie officielle — reportage institutionnel" fetchpriority="high" decoding="async">
+              <img class="pg-image" data-image
+                   src="assets/galerie/ceremonie-officielle-1300.webp"
+                   srcset="assets/galerie/ceremonie-officielle-700.webp 700w, assets/galerie/ceremonie-officielle-1300.webp 1300w"
+                   sizes="(max-width: 640px) 88vw, (max-width: 1200px) 82vw, 1040px"
+                   width="1300" height="866"
+                   alt="Cérémonie officielle — reportage institutionnel"
+                   loading="lazy" decoding="async">
               <button class="pg-nav pg-prev" data-prev type="button" aria-label="Photo précédente">←</button>
               <button class="pg-nav pg-next" data-next type="button" aria-label="Photo suivante">→</button>
-              <button class="pg-zoom" data-zoom type="button">⤢ Agrandir</button>
+              <div class="pg-tools">
+                <button class="pg-play" data-play type="button" aria-label="Mettre en pause le diaporama" aria-pressed="false">❚❚</button>
+                <button class="pg-zoom" data-zoom type="button">⤢ Agrandir</button>
+              </div>
             </div>
+            <p class="sr-only" id="selectionHelp">Utilisez les flèches gauche et droite du clavier pour changer de photo, Entrée pour agrandir.</p>
 
             <div class="pg-bar">
               <div class="pg-info">
@@ -355,26 +475,36 @@
               <div class="pg-dots" data-dots role="group" aria-label="Choisir une photo"></div>
             </div>
             <div class="pg-progress" aria-hidden="true"><span data-bar></span></div>
+            <p class="sr-only" data-status aria-live="polite"></p>
           </article>
 
           <!-- ============ PROJET RÉEL — BOOKCAMP FILO ============ -->
-          <article class="photo-gallery filo-project reveal" data-gallery="filo" data-cat="photo" aria-roledescription="carrousel" aria-label="Bookcamp FILO — reportage photographique">
+          <article class="photo-gallery filo-project reveal" data-gallery="filo" data-cat="photo" role="region" aria-roledescription="carrousel" aria-labelledby="filoTitle">
             <div class="pg-head">
               <div>
                 <span class="pg-kicker">Projet réel · Reportage</span>
-                <h3>Bookcamp des amis de la FILO</h3>
+                <h3 id="filoTitle">Bookcamp des amis de la FILO</h3>
               </div>
-              <span class="pg-counter" aria-live="polite"><b data-count>01</b> / <span data-total>06</span></span>
+              <span class="pg-counter" aria-hidden="true"><b data-count>01</b><span> / </span><span data-total>06</span></span>
             </div>
 
-            <div class="pg-stage" data-stage tabindex="0" aria-label="Reportage Bookcamp FILO — utilisez les flèches ou balayez">
+            <div class="pg-stage" data-stage tabindex="0" role="group" aria-labelledby="filoTitle" aria-describedby="filoHelp">
               <div class="pg-backdrop" data-backdrop aria-hidden="true"></div>
-              <img class="pg-image" data-image src="assets/filo/01-relations-publiques.jpg"
-                   alt="Bookcamp FILO — participante présentant l'ouvrage « Relations Publiques en Afrique »" fetchpriority="high" decoding="async">
+              <img class="pg-image" data-image
+                   src="assets/filo/01-relations-publiques-1300.webp"
+                   srcset="assets/filo/01-relations-publiques-700.webp 700w, assets/filo/01-relations-publiques-1300.webp 1300w"
+                   sizes="(max-width: 640px) 88vw, (max-width: 1200px) 82vw, 1040px"
+                   width="921" height="1300"
+                   alt="Bookcamp FILO — participante présentant l'ouvrage « Relations Publiques en Afrique »"
+                   loading="lazy" decoding="async">
               <button class="pg-nav pg-prev" data-prev type="button" aria-label="Photo précédente">←</button>
               <button class="pg-nav pg-next" data-next type="button" aria-label="Photo suivante">→</button>
-              <button class="pg-zoom" data-zoom type="button">⤢ Agrandir</button>
+              <div class="pg-tools">
+                <button class="pg-play" data-play type="button" aria-label="Mettre en pause le diaporama" aria-pressed="false">❚❚</button>
+                <button class="pg-zoom" data-zoom type="button">⤢ Agrandir</button>
+              </div>
             </div>
+            <p class="sr-only" id="filoHelp">Utilisez les flèches gauche et droite du clavier pour changer de photo, Entrée pour agrandir.</p>
 
             <div class="pg-bar">
               <div class="pg-info">
@@ -384,6 +514,7 @@
               <div class="pg-dots" data-dots role="group" aria-label="Choisir une photo"></div>
             </div>
             <div class="pg-progress" aria-hidden="true"><span data-bar></span></div>
+            <p class="sr-only" data-status aria-live="polite"></p>
 
             <div class="filo-body">
               <div class="pc-tags"><span>Photographie</span><span>Événementiel</span><span>Livre &amp; culture</span></div>
@@ -394,7 +525,13 @@
           </article>
 
           <article class="project-card" data-cat="video">
-            <div class="pc-media"><img src="assets/video.jpg" alt="Couverture d'événement — visuel de démonstration" loading="lazy"><span class="pc-status">Projet type</span></div>
+            <div class="pc-media">
+              <img src="assets/galerie/live-sur-scene-1300.webp"
+                   srcset="assets/galerie/live-sur-scene-700.webp 700w, assets/galerie/live-sur-scene-1300.webp 1300w"
+                   sizes="(max-width: 900px) 92vw, 560px" width="1162" height="1300"
+                   alt="Artiste en concert filmé lors d'un événement" loading="lazy" decoding="async">
+              <span class="pc-status">Événementiel</span>
+            </div>
             <div class="pc-body">
               <div class="pc-tags"><span>Vidéo</span><span>Événement</span></div>
               <h3>Films &amp; couvertures d'événements</h3>
@@ -405,7 +542,13 @@
           </article>
 
           <article class="project-card" data-cat="photo">
-            <div class="pc-media"><img src="assets/reportage.jpg" alt="Reportage événementiel — visuel de démonstration" loading="lazy"><span class="pc-status">Projet type</span></div>
+            <div class="pc-media">
+              <img src="assets/galerie/ceremonie-officielle-1300.webp"
+                   srcset="assets/galerie/ceremonie-officielle-700.webp 700w, assets/galerie/ceremonie-officielle-1300.webp 1300w"
+                   sizes="(max-width: 900px) 92vw, 560px" width="1300" height="866"
+                   alt="Cérémonie officielle — reportage institutionnel" loading="lazy" decoding="async">
+              <span class="pc-status">Institutionnel</span>
+            </div>
             <div class="pc-body">
               <div class="pc-tags"><span>Photo</span><span>Reportage</span></div>
               <h3>Reportages &amp; couvertures</h3>
@@ -416,7 +559,13 @@
           </article>
 
           <article class="project-card" data-cat="photo">
-            <div class="pc-media"><img src="assets/gear.jpg" alt="Identité visuelle — visuel de démonstration" loading="lazy"><span class="pc-status">Projet type</span></div>
+            <div class="pc-media">
+              <img src="assets/galerie/mode-direction-1300.webp"
+                   srcset="assets/galerie/mode-direction-700.webp 700w, assets/galerie/mode-direction-1300.webp 1300w"
+                   sizes="(max-width: 900px) 92vw, 560px" width="900" height="1300"
+                   alt="Portrait mode en studio, direction artistique" loading="lazy" decoding="async">
+              <span class="pc-status">Studio</span>
+            </div>
             <div class="pc-body">
               <div class="pc-tags"><span>Photo</span><span>Brand content</span></div>
               <h3>Images de marque</h3>
@@ -427,7 +576,13 @@
           </article>
 
           <article class="project-card" data-cat="facilitation">
-            <div class="pc-media"><img src="assets/workshop.jpg" alt="Atelier de formation — visuel de démonstration" loading="lazy"><span class="pc-status">Projet type</span></div>
+            <div class="pc-media">
+              <img src="assets/filo/03-prise-de-notes-1300.webp"
+                   srcset="assets/filo/03-prise-de-notes-700.webp 700w, assets/filo/03-prise-de-notes-1300.webp 1300w"
+                   sizes="(max-width: 900px) 92vw, 560px" width="1300" height="867"
+                   alt="Participant prenant des notes pendant un atelier de facilitation" loading="lazy" decoding="async">
+              <span class="pc-status">Atelier</span>
+            </div>
             <div class="pc-body">
               <div class="pc-tags"><span>Facilitation</span><span>AIESEC</span></div>
               <h3>Ateliers leadership &amp; soft skills</h3>
@@ -440,7 +595,7 @@
 
         <div class="project-cta">
           <div><h3>Un projet en tête ?</h3><p>Décrivez-le en quelques lignes : je vous réponds sous 24h avec un avis concret.</p></div>
-          <a href="#contact" class="btn btn-primary">Discuter de votre projet <span>↗</span></a>
+          <a href="#contact" class="btn btn-primary">Discuter de votre projet <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -450,13 +605,16 @@
       <div class="container">
         <div class="section-head">
           <span class="section-num">05</span><span class="section-label">À PROPOS</span>
-          <h2 data-split>Un profil <span class="hl-blue">hybride : image, terrain et transmission</span></h2>
+          <h2 data-split>Un profil <span class="hl-blue"><span class="nowrap">hybride&nbsp;:</span> image, terrain et transmission</span></h2>
         </div>
 
         <div class="about-grid">
           <div class="about-photo">
-            <img src="assets/portrait.png" alt="Portrait d'Aristide Cédric Bassolé">
-            <span class="ap-badge">AC<span>.</span></span>
+            <img src="assets/portrait-853.webp"
+                 srcset="assets/portrait-480.webp 480w, assets/portrait-853.webp 853w"
+                 sizes="(max-width: 900px) 90vw, 300px" width="853" height="1280"
+                 alt="Portrait d'Aristide Cédric Bassolé" loading="lazy" decoding="async">
+            <span class="ap-badge" aria-hidden="true">AC<span>.</span></span>
           </div>
           <div class="about-info">
             <h3>Aristide Cédric Bassolé</h3>
@@ -469,9 +627,9 @@
               <div><span>Réponse</span><strong>24h</strong></div>
             </div>
             <div class="about-socials">
-              <a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener">LinkedIn ↗</a>
-              <a href="https://www.instagram.com/aristide_cedric_/" target="_blank" rel="noopener">Instagram ↗</a>
-              <a href="https://wa.me/22656162255" target="_blank" rel="noopener">WhatsApp ↗</a>
+              <a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://www.instagram.com/aristide_cedric_/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              <a href="https://wa.me/22656162255" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
             </div>
           </div>
           <div class="about-text">
@@ -482,24 +640,46 @@
               <div><span>02</span><div><h4>Livrer vite, proprement</h4><p>Aller vite avec une base lisible et solide, pensée pour évoluer.</p></div></div>
               <div><span>03</span><div><h4>Relier l'image au résultat</h4><p>Garder un lien direct entre ce qu'on crée, ce qu'on mesure et ce que ça change.</p></div></div>
             </div>
-            <div class="distinction"><span>★</span><div><strong>Facilitateur &amp; leader jeunesse</strong><p>Engagé chez AIESEC in Burkina Faso, présent dans plus de 100 pays.</p></div></div>
+            <div class="distinction"><span aria-hidden="true">★</span><div><strong>Facilitateur &amp; leader jeunesse</strong><p>Engagé chez AIESEC in Burkina Faso, présent dans plus de 100 pays.</p></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ TÉMOIGNAGES ============ -->
-    <section class="section section-alt" id="temoignages">
+    <!-- ============ FAQ ============ -->
+    <section class="section section-alt" id="faq">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">06</span><span class="section-label">TÉMOIGNAGES</span>
-          <h2 data-split>Ce que disent <span class="hl-underline">ceux avec qui j'ai travaillé</span></h2>
-          <p class="demo">Espaces prêts à recevoir vos vrais retours clients — remplacez le texte et le nom des trois cartes.</p>
+          <span class="section-num">06</span><span class="section-label">QUESTIONS FRÉQUENTES</span>
+          <h2 data-split>Tout ce qu'il faut savoir <span class="hl-underline">avant de démarrer</span></h2>
+          <p>Les réponses aux questions que l'on me pose le plus souvent. Une autre question ? Écrivez-moi.</p>
         </div>
-        <div class="quotes-grid">
-          <blockquote class="quote-card"><span class="q-mark">“</span><p>À compléter — décrivez en une phrase le résultat que ce client a obtenu grâce à votre travail.</p><footer><span class="q-av">?</span><div><strong>Nom du client</strong><span>Fonction · Organisation</span></div></footer></blockquote>
-          <blockquote class="quote-card"><span class="q-mark">“</span><p>À compléter — un retour sur votre manière de travailler, votre regard ou votre fiabilité.</p><footer><span class="q-av">?</span><div><strong>Nom du client</strong><span>Fonction · Organisation</span></div></footer></blockquote>
-          <blockquote class="quote-card"><span class="q-mark">“</span><p>À compléter — ce qui a fait la différence sur le projet (délai, qualité, impact).</p><footer><span class="q-av">?</span><div><strong>Nom du client</strong><span>Fonction · Organisation</span></div></footer></blockquote>
+
+        <div class="faq-list">
+          <details class="faq-item" name="faq" open>
+            <summary>Quels types de projets acceptez-vous ?</summary>
+            <div class="faq-answer"><p>Reportages photo, films institutionnels et publicitaires, contenus pour les réseaux sociaux, portraits d'entreprise, couvertures d'événements, ainsi que des ateliers de facilitation et de soft skills. Si votre besoin touche l'image ou la transmission, parlons-en.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Travaillez-vous en dehors de Ouagadougou ?</summary>
+            <div class="faq-answer"><p>Oui. Je suis basé à Ouagadougou et j'interviens dans tout le Burkina Faso. Pour l'international, je peux cadrer une production à distance ou me déplacer selon le projet et le budget.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Quel est le délai pour recevoir mes images ou mon film ?</summary>
+            <div class="faq-answer"><p>Une sélection de photos est généralement livrée sous 48 à 72 heures. Pour une vidéo, comptez une à deux semaines selon la durée, le montage et les allers-retours. Le calendrier est fixé dès le cadrage.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Comment se passe une collaboration ?</summary>
+            <div class="faq-answer"><p>Quatre étapes : cadrage du besoin et de l'objectif, production (tournage ou prise de vue), livraison des fichiers dans les formats adaptés, puis ajustements. Vous avez un seul interlocuteur du début à la fin.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Dans quels formats sont livrés les fichiers ?</summary>
+            <div class="faq-answer"><p>Photos en haute définition, optimisées pour le web et l'impression. Vidéos en MP4 adaptées à chaque canal : écran large, vertical réseaux sociaux, format carré. Les fichiers sources restent disponibles sur demande.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Comment démarrer un projet ?</summary>
+            <div class="faq-answer"><p>Écrivez-moi via le formulaire, WhatsApp ou e-mail avec quelques lignes sur votre projet, votre audience et votre échéance. Je réponds sous 24 heures avec une proposition claire et un devis.</p></div>
+          </details>
         </div>
       </div>
     </section>
@@ -515,21 +695,29 @@
 
         <div class="contact-grid">
           <div class="contact-channels">
-            <a href="https://wa.me/22656162255" target="_blank" rel="noopener" class="channel"><span class="ch-icon green">✆</span><span><small>Le plus rapide</small><strong>WhatsApp</strong><em>+226 56 16 22 55</em></span><span class="ch-arrow">↗</span></a>
-            <a href="mailto:aristidecedricbassole@gmail.com" class="channel"><span class="ch-icon blue">✉</span><span><small>Email</small><strong>E-mail</strong><em>aristidecedricbassole@gmail.com</em></span><span class="ch-arrow">↗</span></a>
-            <a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener" class="channel"><span class="ch-icon navy">in</span><span><small>Réseau pro</small><strong>LinkedIn</strong><em>/in/aristide-cedric-bassole</em></span><span class="ch-arrow">↗</span></a>
-            <div class="availability"><span class="av-dot"></span><div><strong>Disponibilités limitées — réponse garantie sous 24h.</strong><small>Heure locale : <span id="clock3">--:--</span> GMT</small></div></div>
+            <a href="https://wa.me/22656162255" target="_blank" rel="noopener noreferrer" class="channel"><span class="ch-icon green" aria-hidden="true">✆</span><span><small>Le plus rapide</small><strong>WhatsApp</strong><em>+226 56 16 22 55</em></span><span class="ch-arrow" aria-hidden="true">↗</span></a>
+            <a href="mailto:aristidecedricbassole@gmail.com" class="channel"><span class="ch-icon blue" aria-hidden="true">✉</span><span><small>Email</small><strong>E-mail</strong><em>aristidecedricbassole@gmail.com</em></span><span class="ch-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener noreferrer" class="channel"><span class="ch-icon navy" aria-hidden="true">in</span><span><small>Réseau pro</small><strong>LinkedIn</strong><em>/in/aristide-cedric-bassole</em></span><span class="ch-arrow" aria-hidden="true">↗</span></a>
+            <div class="availability"><span class="av-dot" aria-hidden="true"></span><div><strong>Disponibilités limitées — réponse garantie sous 24h.</strong><small>Heure locale : <span id="clock3">--:--</span> GMT</small></div></div>
           </div>
 
-          <form class="contact-form" id="contactForm">
-            <div class="field"><label>Type de projet (optionnel)</label>
-              <select id="cf-type"><option>Production vidéo</option><option>Reportage photo</option><option>Identité visuelle</option><option>Atelier / facilitation</option><option>Autre</option></select>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cf-type">Type de projet <span>(optionnel)</span></label>
+              <select id="cf-type" name="type">
+                <option>Production vidéo</option>
+                <option>Reportage photo</option>
+                <option>Identité visuelle</option>
+                <option>Atelier / facilitation</option>
+                <option>Autre</option>
+              </select>
             </div>
-            <div class="field"><label for="cf-name">Nom complet</label><input id="cf-name" type="text" required placeholder="Votre nom"></div>
-            <div class="field"><label for="cf-email">Email</label><input id="cf-email" type="email" required placeholder="vous@exemple.com"></div>
-            <div class="field"><label for="cf-message">Message</label><textarea id="cf-message" rows="4" required placeholder="Décrivez votre projet…"></textarea></div>
-            <button type="submit" class="btn btn-primary form-submit">Recevoir une proposition <span>↗</span></button>
+            <div class="field"><label for="cf-name">Nom complet</label><input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Votre nom" aria-describedby="cf-name-error"><p class="field-error" id="cf-name-error" hidden>Indiquez votre nom.</p></div>
+            <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="vous@exemple.com" aria-describedby="cf-email-error"><p class="field-error" id="cf-email-error" hidden>Indiquez une adresse e-mail valide.</p></div>
+            <div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="4" required placeholder="Décrivez votre projet, votre audience et votre échéance…" aria-describedby="cf-message-error"></textarea><p class="field-error" id="cf-message-error" hidden>Décrivez brièvement votre projet.</p></div>
+            <button type="submit" class="btn btn-primary form-submit">Recevoir une proposition <span aria-hidden="true">↗</span></button>
             <p class="form-note">Premier échange sans engagement. Réponse sous 24h.</p>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -540,28 +728,32 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <a href="#accueil" class="brand"><span class="brand-icon">AC<span>.</span></span><span class="brand-name">Aristide Cédric Bassolé</span></a>
+        <a href="#accueil" class="brand"><span class="brand-icon" aria-hidden="true">AC<span>.</span></span><span class="brand-name">Aristide Cédric Bassolé</span></a>
         <p>Images, films et récits qui livrent des résultats concrets.</p>
-        <small>Burkina Faso · <span id="clock4">--:--</span> GMT</small>
+        <small>Ouagadougou, Burkina Faso · <span id="clock4">--:--</span> GMT</small>
       </div>
-      <div class="footer-col"><h4>Navigation</h4><a href="#impact">Résultats</a><a href="#competences">Compétences</a><a href="#services">Services</a><a href="#projets">Projets</a><a href="#about">À propos</a><a href="#contact">Contact</a></div>
-      <div class="footer-col"><h4>Ailleurs</h4><a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.instagram.com/aristide_cedric_/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://wa.me/22656162255" target="_blank" rel="noopener">WhatsApp ↗</a><a href="mailto:aristidecedricbassole@gmail.com">E-mail ↗</a></div>
-      <div class="footer-col"><h4>Astuce</h4><p>Appuyez sur <kbd>⌘ K</kbd> ou <kbd>/</kbd> pour tout explorer.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><a href="#impact">Résultats</a><a href="#competences">Compétences</a><a href="#services">Services</a><a href="#projets">Projets</a><a href="#about">À propos</a><a href="#faq">Questions fréquentes</a></div>
+      <div class="footer-col"><h4>Ailleurs</h4><a href="https://www.linkedin.com/in/aristide-c%C3%A9dric-bassol%C3%A9-3a6111265" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/aristide_cedric_/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://wa.me/22656162255" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="mailto:aristidecedricbassole@gmail.com">E-mail ↗</a></div>
+      <div class="footer-col"><h4>Contact</h4><a href="tel:+22656162255">+226 56 16 22 55</a><a href="mailto:aristidecedricbassole@gmail.com">aristidecedricbassole@gmail.com</a><p>Interventions au Burkina Faso et à distance.</p></div>
     </div>
     <div class="container footer-bottom"><p>© <span id="year">2026</span> Aristide Cédric Bassolé. Tous droits réservés.</p><a href="#accueil">Haut de page ↑</a></div>
   </footer>
 
   <!-- ============ LIGHTBOX ============ -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionnage des photos" aria-hidden="true">
-    <button class="lb-close" id="lbClose" aria-label="Fermer">×</button>
-    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Photo précédente">←</button>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Fermer">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Photo précédente">←</button>
     <figure class="lb-figure">
-      <img id="lbImage" src="" alt="Photo de la galerie">
+      <img id="lbImage" alt="">
       <figcaption id="lbCaption">Sélection photographique</figcaption>
     </figure>
-    <button class="lb-nav lb-next" id="lbNext" aria-label="Photo suivante">→</button>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Photo suivante">→</button>
     <div class="lb-count" id="lbCount">01 / 12</div>
   </div>
+
+  <noscript>
+    <style>.loader{display:none!important}body{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style>
+  </noscript>
 
   <script src="script.js"></script>
 </body>

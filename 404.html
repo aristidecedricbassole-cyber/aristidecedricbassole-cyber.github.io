@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#f9f8f5">
+  <title>Page introuvable — Aristide Cédric Bassolé</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121521'/%3E%3Ctext x='10' y='44' font-family='Georgia' font-size='34' fill='%23f9f8f5'%3EAC%3C/text%3E%3Ccircle cx='55' cy='45' r='4' fill='%231652ca'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .error-page { min-height: 100svh; display: grid; place-items: center; padding: 32px; text-align: center; }
+    .error-page .brand { justify-content: center; margin-bottom: 28px; }
+    .error-code { font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(5rem, 18vw, 10rem); line-height: .9; letter-spacing: -.07em; color: var(--primary); margin: 0; }
+    .error-page h1 { margin: 12px 0 10px; font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    .error-page p { color: var(--muted); max-width: 46ch; margin: 0 auto 28px; }
+    .error-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main class="error-page">
+    <div>
+      <a href="/" class="brand" aria-label="Retour à l'accueil">
+        <span class="brand-icon" aria-hidden="true">AC<span>.</span></span>
+        <span class="brand-name">Aristide Cédric Bassolé</span>
+      </a>
+      <p class="error-code" aria-hidden="true">404</p>
+      <h1>Cette page n'existe pas (ou plus).</h1>
+      <p>Le lien est peut-être incomplet. Revenez à l'accueil pour découvrir les projets, les services et les photos.</p>
+      <div class="error-actions">
+        <a href="/" class="btn btn-primary">Retour à l'accueil <span aria-hidden="true">↗</span></a>
+        <a href="/#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

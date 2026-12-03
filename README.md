@@ -4,43 +4,65 @@
 **Raccourci :** https://bit.ly/AristideCedricBassole
 **E-mail :** aristidecedricbassole@gmail.com · **WhatsApp :** +226 56 16 22 55
 
-## Galerie photographique (section Projets)
+Photographe, vidéaste et facilitateur indépendant — Ouagadougou, Burkina Faso.
 
-Carrousel de **12 photos réelles** (`assets/galerie/`, optimisées à 1300 px) :
+## Contenu du site
 
-- Institutionnel : cérémonie officielle, cérémonie de promotion
-- Studio : portrait beauté, mode & direction artistique
-- Drone : grand rassemblement, mariée vue du ciel
-- Concert : live sur scène, scène & lumières
-- Mariage : détails de cérémonie
-- Culture : tenue traditionnelle, couple en tenue traditionnelle
-- Portrait : forces de défense
+- Hero avec portrait détouré sur fond navy, badges et horloge GMT
+- 01 · Résultats — chiffres et preuves de production
+- 02 · Compétences — photo, vidéo, storytelling, facilitation
+- 03 · Services + méthode en 4 étapes
+- 04 · Projets — galerie de 12 photos, reportage FILO de 6 photos, 4 cartes projet
+- 05 · À propos — parcours, valeurs, AIESEC
+- 06 · Questions fréquentes — 6 réponses (délais, formats, collaboration)
+- 07 · Contact — WhatsApp, e-mail, LinkedIn et formulaire `mailto:`
 
-Fonctions : défilement automatique (6 s), flèches, points de navigation,
-balayage tactile, clavier (← →), lightbox avec navigation, pause au survol.
-Les photos sont affichées **entières** (`object-fit: contain`) sur un fond
-flouté, avec une hauteur de cadre animée selon le format (portrait / paysage).
+## Galerie photographique
+
+**12 photos réelles** dans `assets/galerie/`, affichées **entières**
+(`object-fit: contain`) sur un fond flouté, avec une hauteur de cadre animée
+selon le format portrait / paysage.
+
+Fonctions : lecture automatique (6,5 s), pause/reprise, flèches, points,
+balayage tactile, clavier (`←` `→` `Home` `End`), lightbox synchronisée,
+pause au survol ou au focus.
+
+Chaque photo existe en **deux largeurs WebP** (`-700.webp` et `-1300.webp`)
+utilisées via `srcset` / `sizes` pour réduire le poids sur mobile.
 
 ## Projet réel — Bookcamp FILO
 
-Reportage photo de **6 images** pour préparer le **bookcamp des amis de la Foire
-Internationale du Livre de Ouagadougou (FILO)**, dans `assets/filo/` :
-portrait avec l'ouvrage « Relations Publiques en Afrique », lecture, prise de
-notes, partage de livres, lecture en plein air et portrait noir & blanc.
+Reportage de **6 images** (`assets/filo/`) réalisé pour préparer le bookcamp des
+amis de la Foire Internationale du Livre de Ouagadougou : portrait avec
+l'ouvrage « Relations Publiques en Afrique », lecture, prise de notes, partage
+de livres, lecture en plein air et portrait noir & blanc.
 
-Galerie dédiée avec défilement automatique, flèches, points, balayage, lightbox.
+## Images
 
-Le projet SONABEL a été retiré.
+- `assets/portrait-480.webp` / `portrait-853.webp` : portrait détouré, fond navy
+- `assets/og-image.jpg` : carte de partage 1200 × 630
+- `assets/icon-192.png`, `icon-512.png`, `apple-touch-icon.png` : icônes
+- `assets/galerie/*` : 12 photos, versions JPG (source) + WebP 700/1300
+- `assets/filo/*` : 6 photos, versions JPG (source) + WebP 700/1300
 
-## Photos
+## Technique
 
-- `assets/portrait.png` : vrai portrait (fond bleu) — hero + À propos
-- `assets/filo-bookcamp.jpg` : reportage réel FILO
-- `assets/galerie/*.jpg` : 12 photos réelles de la galerie
-- Autres visuels de projet : démonstration
+- HTML/CSS/JS statiques, sans dépendance de build
+- Accessibilité : navigation clavier, focus visible, `aria-*`, piège de focus
+  dans la recherche et la lightbox, bouton pause du diaporama, `inert`
+- `prefers-reduced-motion` respecté (loader, curseur, parallaxe, autoplay)
+- SEO : Open Graph, Twitter Card, JSON-LD (Person, WebSite, FAQPage),
+  `robots.txt`, `sitemap.xml`, `manifest.webmanifest`, page `404.html`
+- Thème clair/sombre mémorisé, sans flash au chargement
 
-## Motion design global
+## Déploiement
 
-Loader, split-text, parallaxe, curseur, progression, révélations, recherche ⌘K,
-thème sombre, horloge GMT, galerie animée, lightbox. Désactivé avec
-`prefers-reduced-motion`.
+Hébergement GitHub Pages, dépôt `aristidecedricbassole-cyber.github.io`,
+branche `main`. Les fichiers sont publiés via l'interface web GitHub
+(`/upload/main`), puis vérifiés sur l'URL publique.
+
+## Notes
+
+- Le projet SONABEL a été retiré.
+- Aucun témoignage fictif : la section 06 est une FAQ honnête et utile.
+- Les images « Projet type » de démonstration ont été remplacées par de vraies photos.

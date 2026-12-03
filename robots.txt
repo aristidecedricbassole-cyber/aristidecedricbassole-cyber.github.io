@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aristidecedricbassole-cyber.github.io/sitemap.xml

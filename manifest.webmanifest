@@ -1,0 +1,17 @@
+{
+  "name": "Aristide Cédric Bassolé — Photographe · Vidéaste · Facilitateur",
+  "short_name": "A. C. Bassolé",
+  "description": "Portfolio d'Aristide Cédric Bassolé, photographe, vidéaste et facilitateur indépendant à Ouagadougou.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f9f8f5",
+  "theme_color": "#121521",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
